@@ -116,6 +116,7 @@ dist
 # DynamoDB Local files
 .dynamodb/
 
+
 # Firebase cache directory
 .firebase/
 
